@@ -1,6 +1,6 @@
 # FinLab 量化交易 Python 範例：台股、美股選股與回測
 
-[FinLab](https://finlab.finance) 公開文章的程式碼，共 347 本 notebook。點 Colab 就能在瀏覽器執行，不用安裝。
+[FinLab](https://finlab.finance) 公開文章的程式碼，共 352 本 notebook。點 Colab 就能在瀏覽器執行，不用安裝。
 
 Runnable Python notebooks for Taiwan and US stock backtests, from the [FinLab blog](https://finlab.finance/en/blog).
 
@@ -8,6 +8,11 @@ Runnable Python notebooks for Taiwan and US stock backtests, from the [FinLab bl
 
 | 文章 | 執行 |
 | --- | --- |
+| [Claude Code 費用實測：跑一次台股量化研究花多少？Pro、Max、API 怎麼選](https://finlab.finance/blog/claude-code-cost-quant-research) | [Colab](https://colab.research.google.com/github/finlab-python/finlab-notebooks/blob/main/notebooks/zh/claude-code-cost-quant-research.ipynb) |
+| [Claude Code + Obsidian 打造 LLM Wiki：台股投資研究第二大腦實測](https://finlab.finance/blog/claude-code-obsidian-llm-wiki-investing) | [Colab](https://colab.research.google.com/github/finlab-python/finlab-notebooks/blob/main/notebooks/zh/claude-code-obsidian-llm-wiki-investing.ipynb) |
+| [Claude Skills 教學：自己寫一個台股分析 Skill，裝前裝後實測差多少](https://finlab.finance/blog/claude-skills-tutorial-taiwan-stock) | [Colab](https://colab.research.google.com/github/finlab-python/finlab-notebooks/blob/main/notebooks/zh/claude-skills-tutorial-taiwan-stock.ipynb) |
+| [MCP 是什麼？和 API、Skill 差在哪：用 FinLab MCP 讓 Claude 查台股](https://finlab.finance/blog/mcp-vs-api-skill-finlab) | [Colab](https://colab.research.google.com/github/finlab-python/finlab-notebooks/blob/main/notebooks/zh/mcp-vs-api-skill-finlab.ipynb) |
+| [Ollama 教學：在 Mac 用開源模型分析台股，硬體需求與模型實測](https://finlab.finance/blog/ollama-local-llm-taiwan-stock) | [Colab](https://colab.research.google.com/github/finlab-python/finlab-notebooks/blob/main/notebooks/zh/ollama-local-llm-taiwan-stock.ipynb) |
 | [監獄兔處置股策略重驗：年化 33.0%，回撤比 0050 深、後段只小贏，新制待驗證](https://finlab.finance/blog/disposal-stock-holding-strategy) | [Colab](https://colab.research.google.com/github/finlab-python/finlab-notebooks/blob/main/notebooks/zh/disposal-stock-holding-strategy.ipynb) |
 | [股利成長 ETF：SCHD 五年配息年化成長 7.2%](https://finlab.finance/blog/dividend-growth-etf-backtest) | [Colab](https://colab.research.google.com/github/finlab-python/finlab-notebooks/blob/main/notebooks/zh/dividend-growth-etf-backtest.ipynb) |
 | [等權 S&P 500 ETF：RSP 年化 12%，落後 SPY](https://finlab.finance/blog/equal-weight-sp500-etf-backtest) | [Colab](https://colab.research.google.com/github/finlab-python/finlab-notebooks/blob/main/notebooks/zh/equal-weight-sp500-etf-backtest.ipynb) |
